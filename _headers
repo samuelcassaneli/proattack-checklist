@@ -5,5 +5,7 @@
   Permissions-Policy: geolocation=(self)
 /sw.js
   Cache-Control: no-cache
+/service-worker.js
+  Cache-Control: no-cache
 /index.html
   Cache-Control: no-cache
